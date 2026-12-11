@@ -9,7 +9,7 @@ import os
 from groq import Groq
 
 # ── Set your Groq API key here ────────────────────────────────────────
-GROQ_API_KEY = os.getenv("GROQ_API_KEY", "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")
+GROQ_API_KEY = os.getenv("GROQ_API_KEY", "KEY_here")
 
 client = Groq(api_key=GROQ_API_KEY)
 
