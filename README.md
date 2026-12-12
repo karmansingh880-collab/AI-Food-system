@@ -1,5 +1,7 @@
 # 🍽️ AI Food Assistant
 
+LIVE DEMO: https://huggingface.co/spaces/KARMAN247001/ai-food-assistant
+
 An ML + GenAI app that **predicts calories** from ingredients using real recipe data,
 and **generates recipes** using Groq's LLM (LLaMA 3).
 
